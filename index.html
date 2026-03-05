@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VocABuluM</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  background: linear-gradient(to bottom, #0095B6, #00B4D8); /* teal-blue gradient similar sa logo */
+  position:relative;
+  overflow:hidden;
+  font-family:sans-serif;
+}
+
+body{
+  margin:0;
+  background: linear-gradient(to bottom, #0095B6, #00B4D8);
+  position: relative;
+  overflow-x: hidden;  /* langang scroll horizontally kung sobra lang sa width */
+  overflow-y: auto;    /* vertical scroll allowed */
+  font-family:sans-serif;
+}
+  /* Blog Toggle Styling */
+.blog-title {
+  cursor: pointer;
+  color: #00ffd5; /* matches website theme */
+  margin-bottom: 5px;
+}
+
+.blog-title:hover {
+  text-decoration: underline;
+}
+
+.blog-content {
+  padding-left: 15px;
+  padding-top: 5px;
+  line-height: 1.5;
+}
+
+
+  filter: blur(2px);
+}
+  
+
+/* HEADER */
+header{
+  position:fixed;
+  width:100%;
+  background:rgba(0,0,0,0.6);
+  padding:15px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:1000;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:bold;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:12px;
+}
+
+nav a:hover{
+  color:#00ffd5;
+}
+
+/* SECTIONS */
+section{
+  padding:120px 10%;
+  min-height:100vh;
+}
+
+.card{
+  background:rgba(255,255,255,0.1);
+  padding:25px;
+  border-radius:15px;
+  margin-top:20px;
+}
+
+ #home .card{
+  max-width:600px;
+  margin:auto;
+  text-align:left;
+}
+input{
+  padding:12px;
+  width:60%;
+  max-width:400px;
+  border-radius:25px;
+  border:none;
+}
+
+button{
+  padding:12px 20px;
+  border:none;
+  border-radius:25px;
+  background:#00ffd5;
+  cursor:pointer;
+  margin-top:10px;
+}
+
+/* FOOTER */
+footer{
+  background:black;
+  padding:40px;
+  text-align:center;
+}
+
+.footer-links a{
+  color:white;
+  margin:15px;
+  text-decoration:none;
+}
+
+.footer-links a:hover{
+  color:#00ffd5;
+}
+</style>
+</head>
+  
+
+<body>
+
+<header>
+  <img src="logo (1).png" width="80">
+  
+ <nav>
+<a href="#home">Home</a>
+<a href="#dictionary">Dictionary</a>
+<a href="#blog">Blog</a>
+<a href="#help">Help</a>
+<a href="#about">About Us</a>
+  </nav>
+  
+</header>
+
+<section id="home" style="text-align:center; padding:40px;">
+
+<h1>Welcome to VocABuluM</h1>
+<p>Your smart vocabulary learning platform.</p>
+
+<h2 style="margin-top:40px;">📱 Our App Prototype</h2>
+
+<div style="display:flex; justify-content:center; gap:20px; flex-wrap:wrap; margin-top:30px;">
+
+  <div>
+    <h3>Login Screen</h3>
+    <img src="login.png" width="250" style="border-radius:20px; box-shadow:0 5px 15px rgba(0,0,0,0.2);">
+  </div>
+
+  <div>
+    <h3>Home Screen</h3>
+    <img src="home.png" width="250" style="border-radius:20px; box-shadow:0 5px 15px rgba(0,0,0,0.2);">
+  </div>
+
+  <div>
+    <h3>Quiz Screen</h3>
+    <img src="quiz.png" width="250" style="border-radius:20px; box-shadow:0 5px 15px rgba(0,0,0,0.2);">
+  </div>
+
+  <div>
+    <h3>Dictionary Screen</h3>
+    <img src="dictionary.png" width="250" style="border-radius:20px; box-shadow:0 5px 15px rgba(0,0,0,0.2);">
+  </div>
+
+</div>
+
+</section>
+  
+
+<br>
+<button onclick="location.href='#dictionary'">
+Start Learning Now 🚀
+</button>
+</div>
+</section>
+
+<section id="dictionary">
+<h2>🔍 Dictionary Search</h2>
+
+<input type="text" id="searchWord" placeholder="Enter a word...">
+<br>
+<button onclick="searchDictionary()">Search</button>
+
+<div id="result" style="margin-top:20px;"></div>
+</section>
+  
+  
+
+  <div id="result" style="margin-top:20px;"></div>
+</section>
+  
+
+
+<section id="blog">
+  <h2>📝 Blog</h2>
+
+  <!-- Post #1 -->
+  <div class="card blog-post">
+    <h3 class="blog-title">How VocABuluM Enhances Vocabulary Learning</h3>
+    <div class="blog-content">
+      <p>
+        VocABuluM is designed to help ABM students improve their understanding 
+        of business and accounting terminology through interactive learning.
+      </p>
+      <ul>
+        <li>📖 Smart dictionary with clear definitions</li>
+        <li>🎮 Interactive quizzes with instant feedback</li>
+        <li>📊 Progress tracking to monitor improvement</li>
+        <li>🚀 User-friendly interface for easy navigation</li>
+      </ul>
+      <p>
+        By combining education and technology, the application makes vocabulary 
+        learning more engaging and effective.
+      </p>
+    </div>
+  </div>
+
+  <!-- Post #2 -->
+  <div class="card blog-post">
+    <h3 class="blog-title">The Importance of Business Vocabulary in ABM</h3>
+    <div class="blog-content">
+      <p>
+        A strong foundation in business vocabulary is essential for ABM students. 
+        Understanding key terms improves academic performance and prepares 
+        learners for real-world business environments.
+      </p>
+      <ul>
+        <li>💼 Improves communication in professional settings</li>
+        <li>📚 Strengthens understanding of accounting concepts</li>
+        <li>🎯 Builds confidence in reporting and presentations</li>
+        <li>🌍 Prepares students for future careers in business</li>
+      </ul>
+      <p>
+        Mastering terminology is not just about memorization—it is about 
+        understanding how these concepts apply in real-life situations.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- Help Section -->
+<section id="help" style="padding:40px; text-align:center; background-color:#f9f9f9;">
+  <h2>❓ Help Center</h2>
+
+  <!-- Contact Info -->
+  <p>For assistance, email: 
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vocabulum2@gmail.com" target="_blank">
+      vocabulum2@gmail.com
+    </a>
+  </p>
+  <p>Or call us: +63 912 345 6789</p>
+
+  <!-- Facebook -->
+  <p>Follow us on Facebook:</p>
+  <p>
+    <a href="https://www.facebook.com/profile.php?id=61588426913110" target="_blank">
+      Visit our Facebook Page
+    </a>
+  </p>
+
+  <!-- Facebook Like Button -->
+  <div style="margin-top:20px;">
+    <iframe 
+      src="https://www.facebook.com/plugins/like.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61588426913110&width=120&layout=button&action=like&size=small&share=false&height=35&appId" 
+      width="120" 
+      height="35" 
+      style="border:none;overflow:hidden" 
+      scrolling="no" 
+      frameborder="0" 
+      allowfullscreen="true" 
+      allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+    </iframe>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about" style="padding:60px 20px; text-align:center; color:white;">
+  <div style="
+    max-width:800px;
+    margin:0 auto;
+    background: rgba(0, 0, 0, 0.3); /* semi-transparent black panel */
+    padding:40px;
+    border-radius:20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  ">
+    <h2 style="font-size:2.5rem; margin-bottom:20px;">About VocABuluM</h2>
+    <p style="font-size:1.1rem; line-height:1.8; margin-bottom:20px;">
+      VocABuluM is a digital dictionary designed to help students master vocabulary in a fun and interactive way.
+      It combines a smart dictionary, interactive quizzes, and progress tracking to make learning engaging and effective.
+    </p>
+    <p style="font-size:1.1rem; line-height:1.8;">
+      Our goal is to help ABM students improve their business and accounting vocabulary efficiently while keeping the learning experience enjoyable.
+    <!-- Team / Developers Section -->
+<section id="team" style="padding:60px 20px; text-align:center; color:white;">
+  <div style="
+    max-width:900px;
+    margin:0 auto;
+    background: rgba(0, 0, 0, 0.3); /* semi-transparent panel */
+    padding:40px;
+    border-radius:20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  ">
+    <h2 style="font-size:2.2rem; margin-bottom:30px;">👥 Meet the Developers</h2>
+
+    <!-- Website Creators -->
+    <div style="margin-bottom:20px;">
+      <h3 style="font-size:1.5rem; margin-bottom:10px;">Website Creators</h3>
+      <p style="font-size:1.1rem; line-height:1.8;">Aiken Esteria, Danaya Ducao</p>
+    </div>
+
+    <!-- Group Members -->
+    <div>
+      <h3 style="font-size:1.5rem; margin-bottom:10px;">Group Members</h3>
+      <p style="font-size:1.1rem; line-height:1.8;">
+        Monicah Ondona, Jinel Sajot, Princess Raiza Esparraguerra, John Fritz Paalan,
+        Ronel Trinidad, Prince Eugine Bayawa, Jessiere Nava
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<p id="result"></p>
+</div>
+</section>
+<footer>
+<div class="footer-links">
+<a href="#about">About</a>
+<a href="#">Terms & Policies</a>
+<a href="#help">Contact</a>
+<a href="#">FAQ</a>
+</div>
+
+<p style="margin-top:20px;">© 2026 VocABuluM</p>
+</footer>
+
+<script>
+const dictionary = {
+
+  // ACCOUNTING TERMS
+  "accounting": "The process of recording, summarizing, and reporting financial transactions.",
+  "bookkeeping": "Recording daily financial transactions.",
+  "assets": "Resources owned by a business that have economic value.",
+  "liabilities": "Obligations or debts a business owes.",
+  "equity": "Owner's claim after liabilities are deducted from assets.",
+  "accounts payable": "Money owed by a business to suppliers.",
+  "accounts receivable": "Money owed to a business by customers.",
+  "accrued expenses": "Expenses incurred but not yet paid.",
+  "depreciation": "Decrease in value of an asset over time.",
+  "amortization": "Gradual reduction of a debt over time.",
+  "ledger": "Book of final entry in accounting.",
+  "journal": "Book where transactions are first recorded.",
+  "trial balance": "List of all ledger accounts and balances.",
+  "balance sheet": "Financial statement showing assets, liabilities, and equity.",
+  "income statement": "Financial report showing revenue and expenses.",
+  "cash flow statement": "Report showing cash inflows and outflows.",
+  "working capital": "Current assets minus current liabilities.",
+  "fiscal year": "One-year accounting period.",
+  "auditing": "Examining financial records for accuracy.",
+  "taxation": "System of collecting taxes from individuals or businesses.",
+  "invoice": "Bill sent to a customer for payment.",
+  "receipt": "Proof that payment was made.",
+  "salary": "Fixed payment given to an employee.",
+  "wages": "Payment based on hours worked.",
+  "commission": "Payment based on sales made.",
+  "allowance": "Money given regularly for expenses.",
+  "loan": "Money borrowed that must be paid back.",
+  "overhead": "Ongoing business costs like rent and utilities.",
+  "payroll": "Total amount paid to employees.",
+  "creditor": "Person or company you owe money to.",
+  "debtor": "Person who owes money.",
+  "balance": "Amount remaining in an account.",
+
+  // BUSINESS TERMS
+  "entrepreneur": "Person who starts and manages a business.",
+  "entrepreneurship": "Process of starting and running a business.",
+  "business plan": "Written plan describing business goals and strategies.",
+  "capital": "Money invested in a business.",
+  "investment": "Placing money into something to earn profit.",
+  "profit": "Money left after deducting expenses from revenue.",
+  "loss": "When expenses are greater than revenue.",
+  "revenue": "Income earned from selling goods or services.",
+  "expenses": "Costs incurred in running a business.",
+  "fixed cost": "Expense that does not change with production level.",
+  "variable cost": "Expense that changes with production level.",
+  "break even": "Point where revenue equals expenses.",
+  "franchise": "Right to operate a business using another company’s brand.",
+  "sole proprietorship": "Business owned by one person.",
+  "partnership": "Business owned by two or more people.",
+  "corporation": "Business legally separate from its owners.",
+  "shareholder": "Person who owns shares in a company.",
+  "dividend": "Portion of profit given to shareholders.",
+  "stock": "Shares of ownership in a corporation.",
+  "expense": "Costs incurred in running a business.",
+  
+  // MARKETING TERMS
+  "marketing": "Promoting and selling products or services.",
+  "brand": "Identity or image of a product or company.",
+  "target market": "Specific group of consumers a business aims to reach.",
+  "supply": "Amount of goods available for sale.",
+  "demand": "Consumer desire for goods or services.",
+  "equilibrium": "Point where supply equals demand.",
+  "distribution": "Process of delivering products to customers.",
+  "retail": "Selling goods directly to consumers.",
+  "wholesale": "Selling goods in large quantities.",
+  "e commerce": "Buying and selling goods online.",
+  "promotion": "Activities to increase product awareness.",
+  "pricing": "Setting the value of a product or service.",
+
+  // ECONOMICS TERMS
+  "economy": "System of production and trade in a country.",
+  "economic growth": "Increase in production of goods and services.",
+  "inflation": "General increase in prices over time.",
+  "deflation": "Decrease in general price levels.",
+  "monopoly": "Market structure with only one seller.",
+  "competition": "Rivalry between businesses.",
+  "globalization": "Expansion of businesses internationally.",
+  "tariff": "Tax imposed on imported goods.",
+  "trade": "Buying and selling goods and services.",
+
+  // FINANCE TERMS
+  "credit": "Ability to borrow money with promise to repay.",
+  "debit": "Entry recording money coming into or leaving an account.",
+  "interest": "Cost of borrowing money.",
+  "collateral": "Asset pledged as security for a loan.",
+  "liquidity": "Ability to pay short-term obligations.",
+  "capital gain": "Profit from selling an asset at a higher price.",
+  "gross income": "Total income before deductions.",
+  "net income": "Income remaining after all expenses are deducted.",
+  "inventory": "Goods available for sale.",
+  "budget": "Financial plan for income and expenses."
+};
+
+let learnedWords = 0;
+
+function searchDictionary(){
+  let word = document.getElementById("searchWord").value.toLowerCase();
+  let resultDiv = document.getElementById("result");
+
+  if(dictionary[word]){
+    resultDiv.innerHTML = "<div class='card'><strong>" + word + ":</strong><br>" + dictionary[word] + "</div>";
+    learnedWords++;
+    document.getElementById("wordCount").innerText = learnedWords;
+  } else {
+     resultDiv.innerHTML = "<div class='card'>Word not found in database.</div>";  
+  }
+}
+</script>
